@@ -57,7 +57,7 @@ strong interest in how systems work under the hood and how to secure them.
 
 **Cloud & Tools**
 
-![Cloudflare](https://skillicons.dev/icons?i=cloudflare) ![Firebase](https://skillicons.dev/icons?i=firebase) ![Supabase](https://skillicons.dev/icons?i=supabase) ![Docker](https://skillicons.dev/icons?i=docker) ![Git](https://skillicons.dev/icons?i=git) ![GitHub Actions](https://skillicons.dev/icons?i=githubactions) ![Android Studio](https://skillicons.dev/icons?i=androidstudio) ![Linux](https://skillicons.dev/icons?i=linux) <img src="https://raw.githubusercontent.com/MSR-Cracker/MSR-Cracker/main/profile/smali.svg" alt="Smali" height="48"> <img src="https://raw.githubusercontent.com/MSR-Cracker/MSR-Cracker/main/profile/sql.svg" alt="SQL" height="48">
+![Cloudflare](https://skillicons.dev/icons?i=cloudflare) ![Firebase](https://skillicons.dev/icons?i=firebase) ![Supabase](https://skillicons.dev/icons?i=supabase) ![Docker](https://skillicons.dev/icons?i=docker) ![Git](https://skillicons.dev/icons?i=git) ![GitHub Actions](https://skillicons.dev/icons?i=githubactions) ![Android Studio](https://skillicons.dev/icons?i=androidstudio) ![Linux](https://skillicons.dev/icons?i=linux) <img src="https://raw.githubusercontent.com/MSR-Cracker/MSR-Cracker/main/profile/smali.svg" alt="Smali" height="48"> <img src="https://raw.githubusercontent.com/MSR-Cracker/MSR-Cracker/main/profile/sql-logo.svg" alt="SQL" height="48">
 
 Plus: Android NDK · DEX bytecode · Cloudflare Workers & Pages · Telegram Bot API
 
