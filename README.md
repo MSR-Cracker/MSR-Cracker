@@ -7,7 +7,7 @@
 Developer building web apps, browser games, and Android security tools.
 
 [![Website](https://img.shields.io/badge/Website-msr--coder.pages.dev-2296ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://msr-coder.pages.dev)
-[![Telegram](https://img.shields.io/badge/Telegram-%40MSR__Cracker-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MSR_Cracker)
+[![Telegram](https://img.shields.io/badge/Telegram-%40MSR__Cracker-2CA5E0?style=for-the-badge)](https://t.me/MSR_Cracker)
 
 </div>
 
